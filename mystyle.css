@@ -1,0 +1,47 @@
+body {
+    background-color: aliceblue;
+}
+
+h1 {
+    color: navy;
+    text-align: center;
+}
+
+h2 {
+    color: steelblue;
+    border-bottom: solid 2px skyblue;
+}
+
+h3 {
+    color: teal;
+}
+
+p {
+    color: black;
+}
+
+img.travel {
+    width: 350px;
+    height: 230px;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+hr {
+    border: solid 1px lightblue;
+}
+
+input[type="button"] {
+    background-color: lightblue;
+    padding: 5px 10px;
+}
+
+#kekka {
+    color: blue;
+    font-weight: bold;
+}
+
+#goukei {
+    color: red;
+    font-weight: bold;
+}
