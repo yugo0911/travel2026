@@ -1,1 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
 
+<head>
+    <meta charset="UTF-8">
+    <title>大学生のうちに行ってみたい旅行先</title>
+    <link rel="stylesheet" href="mystyle.css">
+    <script src="imagechange.js"></script>
+    <script src="shindan.js"></script>
+    <script src="keisan.js"></script>
+</head>
+
+<body>
+
+<h1>✈ 大学生のうちに行ってみたい旅行先 ✈</h1>
+
+<p>大学生のうちにいろいろな場所に旅行に行きたいと思っています。<br>
+今回はその中でも特に行ってみたい国内と海外の旅行先を4つ紹介します。</p>
+
+<hr>
+
+<h2>☆ 行ってみたい旅行先一覧 ☆</h2>
+
+<h3>No.1　沖縄</h3>
+<h3>No.2　京都</h3>
+<h3>No.3　ハワイ</h3>
+<h3>No.4　台湾</h3>
+
+<hr>
+
+<h2>☆ 旅行先の紹介 ☆</h2>
+
+<p>画像をクリックすると観光サイトを見ることができます。<br>
+グルメを見るボタンを押すと画像が切り替わります。</p>
+
+<h3>No.1　沖縄</h3>
+
+<a href="https://www.okinawastory.jp/">
+<img src="./image/okinawa.jpg" id="okinawa" class="travel" alt="沖縄の海">
+</a>
+
+<p>沖縄は海がとてもきれいなので、一度行ってみたいです。<br>
+レンタカーを借りて古宇利大橋を渡ったり、沖縄ならではの料理を食べたりしたいです。</p>
+
+<input type="button" value="グルメを見る" onclick="okinawachange();">
+<input type="button" value="元に戻す" onclick="okinawaback();">
+
+<hr>
+
+<h3>No.2　京都</h3>
+
+<a href="https://ja.kyoto.travel/">
+<img src="./image/kyoto.jpg" id="kyoto" class="travel" alt="京都の清水寺">
+</a>
+
+<p>京都では清水寺や嵐山などの有名な観光地を巡りたいです。<br>
+特に紅葉の時期に行って、抹茶を使ったスイーツなどを食べてみたいです。</p>
+
+<input type="button" value="グルメを見る" onclick="kyotochange();">
+<input type="button" value="元に戻す" onclick="kyotoback();">
+
+<hr>
+
+<h3>No.3　ハワイ</h3>
+
+<a href="https://www.allhawaii.jp/">
+<img src="./image/hawaii.jpg" id="hawaii" class="travel" alt="ワイキキビーチ">
+</a>
+
+<p>ハワイではワイキキビーチで泳いだり、ショッピングを楽しんだりしたいです。<br>
+日本でも食べられるロコモコを本場で食べてみたいです。</p>
+
+<input type="button" value="グルメを見る" onclick="hawaiichange();">
+<input type="button" value="元に戻す" onclick="hawaiiback();">
+
+<hr>
+
+<h3>No.4　台湾</h3>
+
+<a href="https://jp.taiwan.net.tw/">
+<img src="./image/taiwan.jpg" id="taiwan" class="travel" alt="台湾の九份">
+</a>
+
+<p>台湾では夜の九份の街並みを実際に見てみたいです。<br>
+また、夜市でいろいろなものを食べ歩いたり、本場の小籠包を食べたりしたいです。</p>
+
+<input type="button" value="グルメを見る" onclick="taiwanchange();">
+<input type="button" value="元に戻す" onclick="taiwanback();">
+
+<hr>
+
+<h2>☆ おすすめ旅行先診断 ☆</h2>
+
+<p>2つの質問に答えると、あなたにおすすめの旅行先がわかります。</p>
+
+<h3>Q1. 国内旅行と海外旅行のどちらに行きたいですか？</h3>
+
+<label><input type="radio" name="basho" id="kokunai" value="1">国内旅行</label>
+<label><input type="radio" name="basho" id="kaigai" value="2">海外旅行</label>
+
+<h3>Q2. 旅行で何を楽しみたいですか？</h3>
+
+<label><input type="radio" name="mokuteki" id="umi" value="1">海や自然</label>
+<label><input type="radio" name="mokuteki" id="kankou" value="2">観光や食べ歩き</label>
+
+<p>
+<input type="button" value="診断する" onclick="shindan();">
+</p>
+
+<p id="kekka">ここに診断結果が表示されます。</p>
+
+<hr>
+
+<h2>☆ 旅行費用の計算 ☆</h2>
+
+<p>旅行に必要な費用を計算してみよう！</p>
+
+<p>往復交通費：<input type="number" id="kotsuhi" min="0"> 円</p>
+<p>1泊の宿泊費：<input type="number" id="shukuhaku" min="0"> 円</p>
+<p>宿泊数：<input type="number" id="haku" min="0"> 泊</p>
+<p>食費の合計：<input type="number" id="shokuhi" min="0"> 円</p>
+<p>その他の費用：<input type="number" id="sonota" min="0"> 円</p>
+
+<input type="button" value="計算する" onclick="keisan();">
+
+<p id="goukei">ここに合計金額が表示されます。</p>
+
+<hr>
+
+<h2>☆ 参考サイト ☆</h2>
+
+<p><a href="https://www.okinawastory.jp/">おきなわ物語</a></p>
+<p><a href="https://ja.kyoto.travel/">京都観光Navi</a></p>
+<p><a href="https://www.allhawaii.jp/">ハワイ州観光局</a></p>
+<p><a href="https://jp.taiwan.net.tw/">台湾観光情報ネット</a></p>
+
+</body>
+
+</html>
